@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: #202b45;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    background: #fff;
+    border-radius: 14px;
+    padding: 28px;
+}
+
+h1 {
+    font-size: 24px;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #667085;
+    margin: 8px 0 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #cfd5e4;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #5567d8;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4152bd;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+#message {
+    color: #c0392b;
+    text-align: center;
+    margin-top: 8px;
+}
+
+ul {
+    list-style: none;
+}
+
+#tableList li,
+#history li {
+    padding: 6px 10px;
+    border-bottom: 1px solid #eceef5;
+    text-align: center;
+}
+
+#quiz {
+    margin-top: 12px;
+    text-align: center;
+}
+
+#quiz[hidden] {
+    display: none;
+}
+
+#question {
+    font-size: 34px;
+    margin: 10px 0 16px;
+}
+
+#feedback {
+    text-align: center;
+    font-weight: bold;
+    margin: 14px 0;
+}
+
+section {
+    margin-top: 20px;
+}
+
+h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+#clearButton {
+    background: #8a93a8;
+}
+
+/* View Documentation Button */
+.documentation-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    background: #764ba2;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.documentation-button:hover {
+    background: #5567d8;
+}
+
+@media (max-width: 420px) {
+    .card {
+        padding: 20px 14px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 0;
+    }
+}
